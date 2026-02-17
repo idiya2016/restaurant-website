@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gourmet Haven - Experience exquisite fine dining with world-class chefs">
+    <title>Gourmet Haven | Fine Dining Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://images.unsplash.com">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-utensils"></i>
+                <span>Gourmet Haven</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video Background -->
+    <section id="home" class="hero">
+        <!-- Video Background with Local File -->
+        <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1920" id="heroVideo">
+            <!-- Local video file -->
+            <source src="videos/cooking_video_1080p_web.mp4" type="video/mp4">
+            <!-- Fallback to CDN if local fails -->
+            <source src="https://videos.pexels.com/video-files/3629711/3629711-uhd_2560_1440_25fps.mp4" type="video/mp4">
+            <!-- Second fallback -->
+            <source src="https://cdn.coverr.co/videos/coverr-cooking-in-a-pan-6835/1080p.mp4" type="video/mp4">
+        </video>
+
+        <!-- Fallback Background Image (shown if video fails) -->
+        <div class="hero-fallback-bg" id="heroFallback"></div>
+
+        <!-- Overlay -->
+        <div class="hero-overlay"></div>
+
+        <!-- Play Button (shown if autoplay blocked) -->
+        <button class="hero-play-btn" id="heroPlayBtn" aria-label="Play video">
+            <i class="fas fa-play"></i>
+        </button>
+
+        <div class="hero-content">
+            <h1 class="animate-on-scroll fade-in">Where Every Bite Becomes a Memory</h1>
+            <p class="animate-on-scroll fade-in">Experience the finest culinary journey with our exquisite dishes crafted by world-class chefs</p>
+            <div class="hero-buttons animate-on-scroll fade-in">
+                <a href="#contact" class="btn btn-primary">Reserve Now</a>
+                <a href="#menu" class="btn btn-secondary">View Menu</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">About Us</h2>
+            <div class="about-content">
+                <div class="about-image animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600" alt="Restaurant Interior" loading="lazy">
+                </div>
+                <div class="about-text animate-on-scroll">
+                    <h3>Our Story</h3>
+                    <p>Founded in 1995, Gourmet Haven has been serving exceptional cuisine for over two decades. Our passion for culinary excellence drives us to create unforgettable dining experiences.</p>
+                    <p>We source only the freshest, locally-sourced ingredients and combine them with traditional techniques and modern innovation to deliver dishes that delight all senses.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <span>Fresh Ingredients</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-medal"></i>
+                            <span>Award Winning</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-user-tie"></i>
+                            <span>Expert Chefs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-images">
+                <div class="about-img-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=400" alt="Restaurant Ambiance" loading="lazy">
+                </div>
+                <div class="about-img-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=400" alt="Fine Dining" loading="lazy">
+                </div>
+                <div class="about-img-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3c47e2ce2?w=400" alt="Plated Dish" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chefs Section -->
+    <section class="chefs section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Our Chefs</h2>
+            <div class="chefs-grid">
+                <div class="chef-card animate-on-scroll">
+                    <div class="chef-image">
+                        <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?w=400" alt="Chef Marco" loading="lazy">
+                    </div>
+                    <div class="chef-info">
+                        <h3>Marco Rossi</h3>
+                        <p>Executive Chef</p>
+                        <p class="chef-desc">20 years of culinary excellence with Michelin-star experience</p>
+                    </div>
+                </div>
+                <div class="chef-card animate-on-scroll">
+                    <div class="chef-image">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400" alt="Chef Sophie" loading="lazy">
+                    </div>
+                    <div class="chef-info">
+                        <h3>Gabriel Laurent</h3>
+                        <p>Pastry Chef</p>
+                        <p class="chef-desc">Master of French patisserie and innovative desserts</p>
+                    </div>
+                </div>
+                <div class="chef-card animate-on-scroll">
+                    <div class="chef-image">
+                        <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=400" alt="Chef David" loading="lazy">
+                    </div>
+                    <div class="chef-info">
+                        <h3>David Chen</h3>
+                        <p>Sous Chef</p>
+                        <p class="chef-desc">Specialist in fusion cuisine and modern cooking techniques</p>
+                    </div>
+                </div>
+                <div class="chef-card animate-on-scroll">
+                    <div class="chef-image">
+                        <img src="https://images.unsplash.com/photo-1595257841889-eca7f0a6b6e6?w=400" alt="Chef Elena" loading="lazy">
+                    </div>
+                    <div class="chef-info">
+                        <h3>Elena Rodriguez</h3>
+                        <p>Head Sommelier</p>
+                        <p class="chef-desc">Expert wine curator with international certifications</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Our Menu</h2>
+
+            <!-- Menu Controls -->
+            <div class="menu-controls animate-on-scroll">
+                <div class="menu-tabs">
+                    <button class="menu-tab active" data-category="all">All</button>
+                    <button class="menu-tab" data-category="starters">Starters</button>
+                    <button class="menu-tab" data-category="mains">Main Courses</button>
+                    <button class="menu-tab" data-category="desserts">Desserts</button>
+                    <button class="menu-tab" data-category="drinks">Drinks</button>
+                </div>
+                <div class="menu-filters">
+                    <button class="filter-btn" data-filter="veg" title="Vegetarian">
+                        <i class="fas fa-leaf"></i>
+                    </button>
+                    <button class="filter-btn" data-filter="non-veg" title="Non-Vegetarian">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </button>
+                    <button class="filter-btn" data-filter="spicy" title="Spicy">
+                        <i class="fas fa-pepper-hot"></i>
+                    </button>
+                    <button class="filter-btn" data-filter="chef-special" title="Chef's Special">
+                        <i class="fas fa-medal"></i>
+                    </button>
+                    <button class="filter-btn" data-filter="gluten-free" title="Gluten-Free">
+                        <i class="fas fa-wheat"></i>
+                    </button>
+                </div>
+                <button class="calorie-toggle" id="calorieToggle">
+                    <i class="fas fa-fire"></i>
+                    <span>Show Calories</span>
+                </button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Starters -->
+                <div class="menu-item-card animate-on-scroll" data-category="starters" data-tags="veg">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1541544744-378ca6f00199?w=400" alt="Bruschetta" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge veg"><i class="fas fa-leaf"></i></span>
+                        </div>
+                        <div class="chef-special-badge" style="display: none;">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>Bruschetta</h3>
+                            <span class="price">$12</span>
+                        </div>
+                        <p class="dish-description">Crispy toasted ciabatta crowned with sun-ripened tomatoes, fragrant basil, and golden olive oil</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-wine-glass"></i> Pairs well with:</span>
+                            <span class="pairing">Pinot Grigio</span>
+                        </div>
+                        <div class="dish-calories" data-calories="180">
+                            <i class="fas fa-fire"></i> 180 cal
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item-card animate-on-scroll" data-category="starters" data-tags="non-veg">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1626804475297-411dbe66f30f?w=400" alt="French Onion Soup" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge non-veg"><i class="fas fa-drumstick-bite"></i></span>
+                        </div>
+                        <div class="chef-special-badge" style="display: none;">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>French Onion Soup</h3>
+                            <span class="price">$14</span>
+                        </div>
+                        <p class="dish-description">Sweet caramelized onions in rich beef broth, crowned with melted gruyère and crusty bread</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-wine-glass"></i> Pairs well with:</span>
+                            <span class="pairing">Cabernet Sauvignon</span>
+                        </div>
+                        <div class="dish-calories" data-calories="320">
+                            <i class="fas fa-fire"></i> 320 cal
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item-card animate-on-scroll" data-category="starters" data-tags="veg gluten-free">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400" alt="Caprese Salad" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge veg"><i class="fas fa-leaf"></i></span>
+                            <span class="badge gluten-free"><i class="fas fa-wheat"></i></span>
+                        </div>
+                        <div class="chef-special-badge" style="display: none;">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>Caprese Salad</h3>
+                            <span class="price">$15</span>
+                        </div>
+                        <p class="dish-description">Creamy buffalo mozzarella layered with vine-ripe tomatoes and sweet basil, drizzled with aged balsamic</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-wine-glass"></i> Pairs well with:</span>
+                            <span class="pairing">Prosecco</span>
+                        </div>
+                        <div class="dish-calories" data-calories="220">
+                            <i class="fas fa-fire"></i> 220 cal
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mains -->
+                <div class="menu-item-card animate-on-scroll" data-category="mains" data-tags="non-veg gluten-free chef-special">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76690b6d012?w=400" alt="Grilled Ribeye Steak" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge non-veg"><i class="fas fa-drumstick-bite"></i></span>
+                            <span class="badge gluten-free"><i class="fas fa-wheat"></i></span>
+                        </div>
+                        <div class="chef-special-badge">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>Grilled Ribeye Steak</h3>
+                            <span class="price">$45</span>
+                        </div>
+                        <p class="dish-description">Prime aged beef, perfectly charred, melting herb butter, tender seasonal vegetables</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-wine-glass"></i> Pairs well with:</span>
+                            <span class="pairing">Malbec or Shiraz</span>
+                        </div>
+                        <div class="dish-calories" data-calories="680">
+                            <i class="fas fa-fire"></i> 680 cal
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item-card animate-on-scroll" data-category="mains" data-tags="non-veg gluten-free">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1580476262798-bddd9dd90e3e?w=400" alt="Pan-Seared Salmon" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge non-veg"><i class="fas fa-drumstick-bite"></i></span>
+                            <span class="badge gluten-free"><i class="fas fa-wheat"></i></span>
+                        </div>
+                        <div class="chef-special-badge" style="display: none;">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>Pan-Seared Salmon</h3>
+                            <span class="price">$38</span>
+                        </div>
+                        <p class="dish-description">Silky Atlantic salmon with crisp skin, zesty lemon butter, tender asparagus spears</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-wine-glass"></i> Pairs well with:</span>
+                            <span class="pairing">Chardonnay</span>
+                        </div>
+                        <div class="dish-calories" data-calories="520">
+                            <i class="fas fa-fire"></i> 520 cal
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item-card animate-on-scroll" data-category="mains" data-tags="veg spicy">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400" alt="Truffle Pasta" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge veg"><i class="fas fa-leaf"></i></span>
+                            <span class="badge spicy"><i class="fas fa-pepper-hot"></i></span>
+                        </div>
+                        <div class="chef-special-badge">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>Truffle Pasta</h3>
+                            <span class="price">$32</span>
+                        </div>
+                        <p class="dish-description">Hand-rolled fettuccine in velvety black truffle cream, finished with aged parmesan</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-wine-glass"></i> Pairs well with:</span>
+                            <span class="pairing">Barbera d'Alba</span>
+                        </div>
+                        <div class="dish-calories" data-calories="580">
+                            <i class="fas fa-fire"></i> 580 cal
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item-card animate-on-scroll" data-category="mains" data-tags="non-veg spicy chef-special">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400" alt="Chicken Tikka Masala" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge non-veg"><i class="fas fa-drumstick-bite"></i></span>
+                            <span class="badge spicy"><i class="fas fa-pepper-hot"></i></span>
+                        </div>
+                        <div class="chef-special-badge">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>Chicken Tikka Masala</h3>
+                            <span class="price">$28</span>
+                        </div>
+                        <p class="dish-description">Tender charred chicken in aromatic spiced tomato cream, fragrant basmati rice</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-wine-glass"></i> Pairs well with:</span>
+                            <span class="pairing">Riesling or Mango Lassi</span>
+                        </div>
+                        <div class="dish-calories" data-calories="620">
+                            <i class="fas fa-fire"></i> 620 cal
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item-card animate-on-scroll" data-category="desserts" data-tags="veg">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400" alt="Classic Tiramisu" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge veg"><i class="fas fa-leaf"></i></span>
+                        </div>
+                        <div class="chef-special-badge" style="display: none;">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>Classic Tiramisu</h3>
+                            <span class="price">$12</span>
+                        </div>
+                        <p class="dish-description">Espresso-kissed ladyfingers layered with mascarpone cream, dusted with cocoa</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-wine-glass"></i> Pairs well with:</span>
+                            <span class="pairing">Vin Santo or Espresso</span>
+                        </div>
+                        <div class="dish-calories" data-calories="450">
+                            <i class="fas fa-fire"></i> 450 cal
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item-card animate-on-scroll" data-category="desserts" data-tags="veg gluten-free">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400" alt="New York Cheesecake" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge veg"><i class="fas fa-leaf"></i></span>
+                            <span class="badge gluten-free"><i class="fas fa-wheat"></i></span>
+                        </div>
+                        <div class="chef-special-badge" style="display: none;">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>New York Cheesecake</h3>
+                            <span class="price">$14</span>
+                        </div>
+                        <p class="dish-description">Silky smooth cream cheese custard on almond crust, crowned with berry compote</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-wine-glass"></i> Pairs well with:</span>
+                            <span class="pairing">Moscato d'Asti</span>
+                        </div>
+                        <div class="dish-calories" data-calories="520">
+                            <i class="fas fa-fire"></i> 520 cal
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item-card animate-on-scroll" data-category="desserts" data-tags="veg spicy">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400" alt="Chocolate Lava Cake" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge veg"><i class="fas fa-leaf"></i></span>
+                            <span class="badge spicy"><i class="fas fa-pepper-hot"></i></span>
+                        </div>
+                        <div class="chef-special-badge">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>Chocolate Lava Cake</h3>
+                            <span class="price">$16</span>
+                        </div>
+                        <p class="dish-description">Warm Belgian chocolate cake with molten center, vanilla bean ice cream, chili-kissed</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-wine-glass"></i> Pairs well with:</span>
+                            <span class="pairing">Port Wine or Coffee</span>
+                        </div>
+                        <div class="dish-calories" data-calories="580">
+                            <i class="fas fa-fire"></i> 580 cal
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-item-card animate-on-scroll" data-category="drinks" data-tags="veg gluten-free">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400" alt="Signature Cocktail" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge veg"><i class="fas fa-leaf"></i></span>
+                            <span class="badge gluten-free"><i class="fas fa-wheat"></i></span>
+                        </div>
+                        <div class="chef-special-badge">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>Signature Cocktail</h3>
+                            <span class="price">$16</span>
+                        </div>
+                        <p class="dish-description">Premium vodka shaken with fresh berries, lime, and a hint of elderflower</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-utensils"></i> Pairs well with:</span>
+                            <span class="pairing">Appetizers & Salads</span>
+                        </div>
+                        <div class="dish-calories" data-calories="180">
+                            <i class="fas fa-fire"></i> 180 cal
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item-card animate-on-scroll" data-category="drinks" data-tags="veg gluten-free">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400" alt="House Wine" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge veg"><i class="fas fa-leaf"></i></span>
+                            <span class="badge gluten-free"><i class="fas fa-wheat"></i></span>
+                        </div>
+                        <div class="chef-special-badge" style="display: none;">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>House Wine</h3>
+                            <span class="price">$10</span>
+                        </div>
+                        <p class="dish-description">Carefully curated selection of red, white, or rosé from renowned vineyards</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-utensils"></i> Pairs well with:</span>
+                            <span class="pairing">Any Main Course</span>
+                        </div>
+                        <div class="dish-calories" data-calories="125">
+                            <i class="fas fa-fire"></i> 125 cal
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item-card animate-on-scroll" data-category="drinks" data-tags="veg gluten-free">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400" alt="Fresh Mojito" loading="lazy">
+                        <div class="dish-badges">
+                            <span class="badge veg"><i class="fas fa-leaf"></i></span>
+                            <span class="badge gluten-free"><i class="fas fa-wheat"></i></span>
+                        </div>
+                        <div class="chef-special-badge" style="display: none;">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="dish-header">
+                            <h3>Fresh Mojito</h3>
+                            <span class="price">$14</span>
+                        </div>
+                        <p class="dish-description">Muddled mint and lime with white rum, topped with sparkling soda and ice</p>
+                        <div class="pairs-well">
+                            <span><i class="fas fa-utensils"></i> Pairs well with:</span>
+                            <span class="pairing">Seafood & Light Dishes</span>
+                        </div>
+                        <div class="dish-calories" data-calories="165">
+                            <i class="fas fa-fire"></i> 165 cal
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600" alt="Restaurant" loading="lazy">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3c47e2ce2?w=600" alt="Food" loading="lazy">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600" alt="Dining" loading="lazy">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600" alt="Chef" loading="lazy">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600" alt="Interior" loading="lazy">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600" alt="Dish" loading="lazy">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?w=600" alt="Appetizer" loading="lazy">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600" alt="Pasta Dish" loading="lazy">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=600" alt="Breakfast" loading="lazy">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600" alt="Seafood" loading="lazy">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600" alt="Dessert" loading="lazy">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=600" alt="Bar" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Behind the Bar Section -->
+    <section class="behind-bar section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Behind the Bar</h2>
+            <p class="section-subtitle animate-on-scroll">Crafted by our expert mixologists, each cocktail tells a story</p>
+
+            <div class="bar-content">
+                <div class="bartender-info animate-on-scroll">
+                    <div class="bartender-image">
+                        <img src="https://images.unsplash.com/photo-1574097024780-04ca9ea0e2e9?w=600" alt="Head Bartender" loading="lazy">
+                    </div>
+                    <div class="bartender-text">
+                        <h3>Meet Our Mixologist</h3>
+                        <p class="bartender-name">Alex Rivera</p>
+                        <p class="bartender-title">Head Bartender</p>
+                        <p class="bartender-bio">With 15 years of experience crafting exceptional cocktails, Alex brings creativity and precision to every glass. Trained in Tokyo and New York, Alex's passion for mixology shines through in each signature creation.</p>
+                        <div class="bartender-specialties">
+                            <span><i class="fas fa-check"></i> Classic Cocktails</span>
+                            <span><i class="fas fa-check"></i> Molecular Mixology</span>
+                            <span><i class="fas fa-check"></i> Custom Creations</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="signature-drinks">
+                    <div class="drink-card animate-on-scroll">
+                        <div class="drink-image">
+                            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400" alt="Sunset Spritz" loading="lazy">
+                            <span class="drink-badge">Signature</span>
+                        </div>
+                        <div class="drink-info">
+                            <h3>Sunset Spritz</h3>
+                            <p class="drink-desc">Aperol, prosecco, blood orange, soda</p>
+                            <p class="drink-taste">Citrusy • Refreshing • Bubbly</p>
+                            <div class="drink-meta">
+                                <span class="drink-price">$16</span>
+                                <span class="drink-strength"><i class="fas fa-wine-glass"></i> Light</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="drink-card animate-on-scroll">
+                        <div class="drink-image">
+                            <img src="https://images.unsplash.com/photo-1536935338788-843bb63034c7?w=400" alt="Smoked Old Fashioned" loading="lazy">
+                            <span class="drink-badge">Signature</span>
+                        </div>
+                        <div class="drink-info">
+                            <h3>Smoked Old Fashioned</h3>
+                            <p class="drink-desc">Bourbon, maple syrup, angostura, hickory smoke</p>
+                            <p class="drink-taste">Smoky • Rich • Complex</p>
+                            <div class="drink-meta">
+                                <span class="drink-price">$18</span>
+                                <span class="drink-strength"><i class="fas fa-wine-glass"></i> Strong</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="drink-card animate-on-scroll">
+                        <div class="drink-image">
+                            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400" alt="Lavender Martini" loading="lazy">
+                            <span class="drink-badge">Popular</span>
+                        </div>
+                        <div class="drink-info">
+                            <h3>Lavender Martini</h3>
+                            <p class="drink-desc">Gin, lavender syrup, lemon, egg white</p>
+                            <p class="drink-taste">Floral • Smooth • Elegant</p>
+                            <div class="drink-meta">
+                                <span class="drink-price">$17</span>
+                                <span class="drink-strength"><i class="fas fa-wine-glass"></i> Medium</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="drink-card animate-on-scroll">
+                        <div class="drink-image">
+                            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400" alt="Mango Mojito" loading="lazy">
+                            <span class="drink-badge">Fresh</span>
+                        </div>
+                        <div class="drink-info">
+                            <h3>Mango Mojito</h3>
+                            <p class="drink-desc">White rum, fresh mango, mint, lime, soda</p>
+                            <p class="drink-taste">Tropical • Minty • Cool</p>
+                            <div class="drink-meta">
+                                <span class="drink-price">$15</span>
+                                <span class="drink-strength"><i class="fas fa-wine-glass"></i> Light</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="drink-card animate-on-scroll">
+                        <div class="drink-image">
+                            <img src="https://images.unsplash.com/photo-1575023782549-62ca0d246207?w=400" alt="Espresso Martini" loading="lazy">
+                            <span class="drink-badge">Classic</span>
+                        </div>
+                        <div class="drink-info">
+                            <h3>Espresso Martini</h3>
+                            <p class="drink-desc">Vodka, espresso, coffee liqueur, vanilla</p>
+                            <p class="drink-taste">Bold • Caffeinated • Sweet</p>
+                            <div class="drink-meta">
+                                <span class="drink-price">$17</span>
+                                <span class="drink-strength"><i class="fas fa-wine-glass"></i> Strong</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="drink-card animate-on-scroll">
+                        <div class="drink-image">
+                            <img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400" alt="Berry Bliss" loading="lazy">
+                            <span class="drink-badge">New</span>
+                        </div>
+                        <div class="drink-info">
+                            <h3>Berry Bliss</h3>
+                            <p class="drink-desc">Gin, mixed berries, elderflower, tonic</p>
+                            <p class="drink-taste">Fruity • Floral • Crisp</p>
+                            <div class="drink-meta">
+                                <span class="drink-price">$16</span>
+                                <span class="drink-strength"><i class="fas fa-wine-glass"></i> Medium</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="happy-hour animate-on-scroll">
+                <div class="happy-hour-content">
+                    <i class="fas fa-cocktail"></i>
+                    <h3>Happy Hour</h3>
+                    <p>Monday - Friday | 4:00 PM - 7:00 PM</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> $5 Select Cocktails</li>
+                        <li><i class="fas fa-check"></i> $6 House Wines</li>
+                        <li><i class="fas fa-check"></i> $4 Craft Beers</li>
+                        <li><i class="fas fa-check"></i> Complimentary Appetizers</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">What Our Guests Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-image">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150" alt="Sarah M." loading="lazy">
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"An absolutely incredible dining experience! The food was exquisite and the service was impeccable. Will definitely return!"</p>
+                        <h4>Sarah Mitchell</h4>
+                        <span>Food Critic</span>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150" alt="James T." loading="lazy">
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The best restaurant in the city! Chef Marco's creations are pure art. The ambiance is perfect for special occasions."</p>
+                        <h4>James Thompson</h4>
+                        <span>Regular Guest</span>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150" alt="Emily R." loading="lazy">
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Celebrated our anniversary here and it was magical. The staff went above and beyond to make our evening special."</p>
+                        <h4>Emily Rodriguez</h4>
+                        <span>Food Blogger</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Host an Event Section -->
+    <section class="host-event section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Host an Event</h2>
+            <p class="section-subtitle animate-on-scroll">Make your special occasion unforgettable with our private dining and event services</p>
+
+            <div class="event-content">
+                <div class="event-features animate-on-scroll">
+                    <h3>Why Choose Us?</h3>
+                    <div class="event-feature">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h4>Capacity</h4>
+                            <p>Accommodating groups from 10 to 200 guests</p>
+                        </div>
+                    </div>
+                    <div class="event-feature">
+                        <i class="fas fa-utensils"></i>
+                        <div>
+                            <h4>Custom Menus</h4>
+                            <p>Tailored dining experiences for your event</p>
+                        </div>
+                    </div>
+                    <div class="event-feature">
+                        <i class="fas fa-music"></i>
+                        <div>
+                            <h4>Entertainment</h4>
+                            <p>Live music, DJ, or AV equipment available</p>
+                        </div>
+                    </div>
+                    <div class="event-feature">
+                        <i class="fas fa-glass-cheers"></i>
+                        <div>
+                            <h4>Full Bar</h4>
+                            <p>Premium cocktails, wines, and spirits</p>
+                        </div>
+                    </div>
+                    <div class="event-feature">
+                        <i class="fas fa-parking"></i>
+                        <div>
+                            <h4>Valet Parking</h4>
+                            <p>Complimentary valet for all guests</p>
+                        </div>
+                    </div>
+                    <div class="event-feature">
+                        <i class="fas fa-camera"></i>
+                        <div>
+                            <h4>Photo Ready</h4>
+                            <p>Beautiful backdrops for memorable photos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="event-form animate-on-scroll" id="eventForm">
+                    <h3>Book Your Event</h3>
+
+                    <div class="form-group">
+                        <label for="eventName">Event Type</label>
+                        <select id="eventName" name="eventName" required>
+                            <option value="">Select Event Type</option>
+                            <option value="wedding">Wedding Reception</option>
+                            <option value="corporate">Corporate Event</option>
+                            <option value="birthday">Birthday Celebration</option>
+                            <option value="anniversary">Anniversary Party</option>
+                            <option value="graduation">Graduation Party</option>
+                            <option value="rehearsal">Rehearsal Dinner</option>
+                            <option value="baby-shower">Baby Shower</option>
+                            <option value="bridal-shower">Bridal Shower</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="eventDate">Preferred Date</label>
+                            <input type="date" id="eventDate" name="eventDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="eventTime">Preferred Time</label>
+                            <input type="time" id="eventTime" name="eventTime" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guestCount">Number of Guests</label>
+                        <div class="guest-selector">
+                            <button type="button" class="guest-btn minus" aria-label="Decrease guests">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <input type="number" id="guestCount" name="guestCount" min="10" max="200" value="20" required>
+                            <button type="button" class="guest-btn plus" aria-label="Increase guests">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="guest-range">
+                            <span>10</span>
+                            <div class="range-bar">
+                                <div class="range-fill"></div>
+                            </div>
+                            <span>200+</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Service Preferences</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="service" value="plated">
+                                <span class="checkmark"></span>
+                                Plated Dinner
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="service" value="buffet">
+                                <span class="checkmark"></span>
+                                Buffet Style
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="service" value="cocktail">
+                                <span class="checkmark"></span>
+                                Cocktail Reception
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="service" value="family">
+                                <span class="checkmark"></span>
+                                Family Style
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventBudget">Estimated Budget</label>
+                        <select id="eventBudget" name="eventBudget">
+                            <option value="">Select Budget Range</option>
+                            <option value="2000-5000">$2,000 - $5,000</option>
+                            <option value="5000-10000">$5,000 - $10,000</option>
+                            <option value="10000-20000">$10,000 - $20,000</option>
+                            <option value="20000+">$20,000+</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventNotes">Special Requests</label>
+                        <textarea id="eventNotes" name="eventNotes" rows="4" placeholder="Tell us about your vision, dietary restrictions, or any special requirements..."></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="eventContactName">Your Name</label>
+                            <input type="text" id="eventContactName" name="contactName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="eventContactEmail">Email</label>
+                            <input type="email" id="eventContactEmail" name="contactEmail" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventContactPhone">Phone Number</label>
+                        <input type="tel" id="eventContactPhone" name="contactPhone" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Request Event Consultation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info animate-on-scroll">
+                    <h3>Get in Touch</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>123 Culinary Street, Food City, FC 12345</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>info@gourmethaven.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Mon-Sun: 11:00 AM - 10:00 PM</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form animate-on-scroll">
+                    <h3>Book a Table</h3>
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="time" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Number of Guests</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5+">5+ People</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Special Requests" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Book Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Gourmet Haven. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

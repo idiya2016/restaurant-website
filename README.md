@@ -1,5 +1,6 @@
 # 🍽️ Gourmet Haven - Restaurant Website
-
+Originally developed: spring 2025 (University coursework)  
+Uploaded to GitHub: Feb 2026 for portfolio archival
 A modern, responsive restaurant website built with HTML, CSS, and JavaScript.
 
 ![Restaurant Website](https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200)
